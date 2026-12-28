@@ -1,0 +1,3 @@
+combat-seconds: 15
+kill-on-combat-log: true
+repeat-kill-cooldown-minutes: 10

@@ -1,0 +1,8 @@
+name: SoulStreak
+version: '1.0'
+main: me.smp.soulstreak.SoulStreak
+api-version: '1.21'
+commands:
+  soul:
+    description: View your streak or the leaderboard
+    usage: /soul [top]
